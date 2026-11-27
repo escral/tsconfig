@@ -1,6 +1,6 @@
 {
     "name": "@escral/tsconfig",
-    "version": "0.3.0",
+    "version": "1.0.0",
     "description": "Shared tsconfig presets for TypeScript 6",
     "license": "MIT",
     "repository": {
