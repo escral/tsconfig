@@ -3,6 +3,7 @@
     "display": "@escral/tsconfig/vue",
     "compilerOptions": {
         "jsx": "preserve",
+        "jsxImportSource": "vue",
         "types": [
             "node",
             "vite/client"

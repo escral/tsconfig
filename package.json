@@ -1,6 +1,12 @@
 {
     "name": "@escral/tsconfig",
-    "version": "0.2.1",
+    "version": "0.3.0",
+    "description": "Shared tsconfig presets for TypeScript 6",
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/escral/tsconfig.git"
+    },
     "type": "module",
     "files": [
         "*.json",
@@ -14,10 +20,20 @@
         "./lib": "./lib.json",
         "./vue": "./vue.json"
     },
+    "publishConfig": {
+        "access": "public"
+    },
     "scripts": {
-        "release": "pnpm new-version -s npm publish --access public"
+        "release": "pnpm test && new-version && pnpm publish",
+        "test": "node test/run.js"
     },
     "devDependencies": {
-        "@escral/versioning": "^1.5"
-    }
+        "@escral/versioning": "^2.0.0",
+        "@types/node": "^22.20.7",
+        "typescript": "^6.0.3",
+        "vite": "^8.4.0",
+        "vue": "^3.5.46",
+        "vue-tsc": "^3.3.14"
+    },
+    "packageManager": "pnpm@12.23.0"
 }

@@ -3,14 +3,10 @@
     "display": "@escral/tsconfig/lib",
     "compilerOptions": {
         "lib": [
-            "ES2022",
+            "ES2024",
             "DOM"
         ],
-        "outDir": "dist",
         "declaration": true,
-        "declarationMap": true,
-        "composite": true,
-        "sourceMap": true,
         "isolatedDeclarations": true
     }
 }

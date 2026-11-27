@@ -1,0 +1,4 @@
+{
+    "extends": "../../cli.json",
+    "include": ["src"]
+}
